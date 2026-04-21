@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Symbols | PatriotHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PAGE LOADER -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">Patriot<span>Hub</span></div>
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Patriot<span>Hub</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="unity.html">Unity</a></li>
+                <li><a href="symbols.html">Symbols</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="heroes.html">Heroes</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <!-- STORY MODAL -->
+    <div class="modal-overlay" id="storyModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeStoryModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1516826957135-700dedea698c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content">
+            <h1>National Symbols</h1>
+        </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Identities of a Nation</h2>
+                <p>National symbols are sacred visual representations of a country's history, values, and sovereignty.</p>
+            </div>
+
+            <div class="card-grid">
+                <!-- Symbol 1 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1604076913837-52ab5f9e0f4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="National Flag">
+                    </div>
+                    <div class="card-body">
+                        <h3>The National Flag</h3>
+                        <p>The flag is the most recognizable symbol of a nation. Its colors and emblems represent the struggles, bloodshed, and hopes of the founding fathers. It is a rallying point for citizens and commands deep respect.</p>
+                        <button class="btn story-btn" onclick="openStoryModal('flag')">Read Story</button>
+                    </div>
+                </div>
+
+                <!-- Symbol 2 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="National Anthem">
+                    </div>
+                    <div class="card-body">
+                        <h3>The National Anthem</h3>
+                        <p>A musical composition that evokes a sense of patriotism. It is sung on official occasions, schools, and sporting events, reminding citizens of their shared heritage and collective destiny.</p>
+                        <button class="btn story-btn" onclick="openStoryModal('anthem')">Read Story</button>
+                    </div>
+                </div>
+
+                <!-- Symbol 3 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coat of Arms">
+                    </div>
+                    <div class="card-body">
+                        <h3>Coat of Arms</h3>
+                        <p>The official seal of the state, used on government documents, currency, and embassies. It features elements like shields, animals, or crops that represent the nation's strength, economy, and ideals.</p>
+                        <button class="btn story-btn" onclick="openStoryModal('coat')">Read Story</button>
+                    </div>
+                </div>
+
+                <!-- Symbol 4 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="National Monuments">
+                    </div>
+                    <div class="card-body">
+                        <h3>National Monuments</h3>
+                        <p>Physical structures like independence squares, statues, and memorials. They serve as historical markers, honoring the sacrifices of ancestors and preserving the nation's architectural heritage.</p>
+                        <button class="btn story-btn" onclick="openStoryModal('monument')">Read Story</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Patriot<span>Hub</span></h2>
+                    <p>An educational platform dedicated to fostering patriotism, celebrating national identity, and promoting unity among citizens.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Patriotism</a></li>
+                        <li><a href="unity.html">Unity</a></li>
+                        <li><a href="symbols.html">Symbols</a></li>
+                        <li><a href="heroes.html">Heroes</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="culture.html">Culture & Heritage</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 PatriotHub. All Rights Reserved. Built with pride.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
